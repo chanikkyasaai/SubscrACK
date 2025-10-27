@@ -1,0 +1,46 @@
+# Node modules
+node_modules/
+*/node_modules/
+**/node_modules/
+
+# Dependencies
+package-lock.json
+**/package-lock.json
+bun.lockb
+**/bun.lockb
+
+# Azure Functions
+azure-functions-core-tools/
+**/azure-functions-core-tools/
+
+# Local settings
+local.settings.json
+**/local.settings.json
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+lerna-debug.log*
+yarn-debug.log*
+yarn-error.log*
